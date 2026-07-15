@@ -16,13 +16,10 @@
 
 ---
 
+## 2. [Programación Dinámica]
 
-- Memoización: Usa resursividad y almacenamiento.
+**Fecha:** [15-07-2026]
 
-programación dinámica = recursividad + memoria de resultados
+**Descripción:** [Explicar qué muestra esta captura o que desarrollo en clases]
 
-- Tabulación: usa iteración y una tabla de resultados. 
-
-progrmación dinámica = 
-
-- Memoización caching:   
+---

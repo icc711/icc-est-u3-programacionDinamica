@@ -1,10 +1,12 @@
 
+
 public class App {
     public static void main(String[] args) throws Exception {
         runFibonacci();
         //runFibonacciRecPD();
         //runFibonacci2();
         runFibonacciIter();
+        Maze maze = new Maze();
     }
 
     private static void runFibonacci() {
